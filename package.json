@@ -1,5 +1,5 @@
 {
-  "name": "portman-cli",
+  "name": "@avinashchby/portman",
   "version": "0.1.0",
   "description": "Port management utility for developers — kill, scan, watch, and manage ports",
   "license": "MIT",
